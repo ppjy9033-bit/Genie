@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Genie/static/css/main.26ae70ae.css",
+    "main.js": "/Genie/static/js/main.c713c3e9.js",
+    "static/js/453.53448869.chunk.js": "/Genie/static/js/453.53448869.chunk.js",
+    "index.html": "/Genie/index.html",
+    "main.26ae70ae.css.map": "/Genie/static/css/main.26ae70ae.css.map",
+    "main.c713c3e9.js.map": "/Genie/static/js/main.c713c3e9.js.map",
+    "453.53448869.chunk.js.map": "/Genie/static/js/453.53448869.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.26ae70ae.css",
+    "static/js/main.c713c3e9.js"
+  ]
+}
